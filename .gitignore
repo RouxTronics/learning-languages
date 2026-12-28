@@ -1,0 +1,35 @@
+# OS & Editors
+.DS_Store
+.vscode/
+.idea/
+*.swp
+*~
+
+# C / C++
+*.o
+*.out
+*.exe
+*.so
+*.a
+a.out
+
+# Go
+*.test
+vendor/
+go.work
+
+# Java
+*.class
+*.jar
+*.war
+out/
+bin/
+target/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
