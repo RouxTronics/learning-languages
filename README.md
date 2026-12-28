@@ -1,14 +1,16 @@
 # Learning Languages
 
-A monorepo for exercises, experiments, and small labs across multiple programming languages.
+A monorepo for exercises, experiments, and small security-focused labs across multiple programming languages.
 
 ## Structure
-- `c/` — Basics, pointers, memory, and file I/O
-- `go/` — Basics and concurrency
+- `bash/` — Basics, automation, log parsing, and recon
+- `c/` — Basics, pointers, memory, file I/O, and hardening
+- `go/` — Basics, concurrency, and net-tools
 - `java/` — Core OOP and small Swing experiments
-- `python/` — Basics and Black Hat Python (`bhp/`) exercises
+- `python/` — Basics, Black Hat Python (`bhp/`), and tooling
 
 ## Quick Run Reference
+- **Bash:** `shellcheck script.sh && bash -euo pipefail script.sh`
 - **C:** `gcc -Wall -Wextra -Werror main.c -o main && ./main`
 - **Go:** `go run main.go`
 - **Java:** `javac Main.java && java Main`
